@@ -1,0 +1,546 @@
+{
+  "total_articulos": 101669,
+  "total_columnas": 25,
+  "duplicados_article_id": 0,
+  "product_codes_unicos": 44718,
+  "variantes_promedio": 2.27,
+  "n_clases": 20,
+  "n_colores": 50,
+  "n_apariencias": 30,
+  "ratio_desbalance": 23.62,
+  "palabras_desc_media": 23.68,
+  "palabras_desc_mediana": 22.0,
+  "leakage_excluidas": [
+    "product_type_no",
+    "product_type_name",
+    "product_group_name",
+    "department_no",
+    "department_name",
+    "section_no",
+    "section_name",
+    "index_code",
+    "index_name",
+    "index_group_no",
+    "index_group_name",
+    "garment_group_no"
+  ],
+  "disjoint_ok": true,
+  "splits": [
+    {
+      "conjunto": "Entrenamiento",
+      "articulos": 71480,
+      "pct_articulos": 70.31,
+      "product_codes": 31302
+    },
+    {
+      "conjunto": "Validación",
+      "articulos": 15120,
+      "pct_articulos": 14.87,
+      "product_codes": 6708
+    },
+    {
+      "conjunto": "Prueba",
+      "articulos": 15069,
+      "pct_articulos": 14.82,
+      "product_codes": 6708
+    }
+  ],
+  "clases_top": [
+    {
+      "categoria": "Jersey Fancy",
+      "articulos": 21445,
+      "pct": 21.09
+    },
+    {
+      "categoria": "Accessories",
+      "articulos": 11519,
+      "pct": 11.33
+    },
+    {
+      "categoria": "Jersey Basic",
+      "articulos": 8126,
+      "pct": 7.99
+    },
+    {
+      "categoria": "Knitwear",
+      "articulos": 7490,
+      "pct": 7.37
+    },
+    {
+      "categoria": "Under-, Nightwear",
+      "articulos": 7441,
+      "pct": 7.32
+    },
+    {
+      "categoria": "Trousers",
+      "articulos": 6727,
+      "pct": 6.62
+    },
+    {
+      "categoria": "Blouses",
+      "articulos": 5838,
+      "pct": 5.74
+    },
+    {
+      "categoria": "Shoes",
+      "articulos": 5145,
+      "pct": 5.06
+    },
+    {
+      "categoria": "Dresses Ladies",
+      "articulos": 4874,
+      "pct": 4.79
+    },
+    {
+      "categoria": "Outdoor",
+      "articulos": 4501,
+      "pct": 4.43
+    },
+    {
+      "categoria": "Trousers Denim",
+      "articulos": 3100,
+      "pct": 3.05
+    },
+    {
+      "categoria": "Swimwear",
+      "articulos": 2787,
+      "pct": 2.74
+    },
+    {
+      "categoria": "Socks and Tights",
+      "articulos": 2272,
+      "pct": 2.23
+    },
+    {
+      "categoria": "Shirts",
+      "articulos": 2116,
+      "pct": 2.08
+    },
+    {
+      "categoria": "Woven/Jersey/Knitted mix Baby",
+      "articulos": 1965,
+      "pct": 1.93
+    },
+    {
+      "categoria": "Shorts",
+      "articulos": 1559,
+      "pct": 1.53
+    },
+    {
+      "categoria": "Dresses/Skirts girls",
+      "articulos": 1541,
+      "pct": 1.52
+    },
+    {
+      "categoria": "Skirts",
+      "articulos": 1254,
+      "pct": 1.23
+    },
+    {
+      "categoria": "Special Offers",
+      "articulos": 1061,
+      "pct": 1.04
+    },
+    {
+      "categoria": "Dressed",
+      "articulos": 908,
+      "pct": 0.89
+    }
+  ],
+  "colores_top": [
+    {
+      "color": "Black",
+      "articulos": 21499
+    },
+    {
+      "color": "Dark Blue",
+      "articulos": 11841
+    },
+    {
+      "color": "White",
+      "articulos": 9291
+    },
+    {
+      "color": "Light Pink",
+      "articulos": 5723
+    },
+    {
+      "color": "Grey",
+      "articulos": 4380
+    },
+    {
+      "color": "Blue",
+      "articulos": 3232
+    },
+    {
+      "color": "Light Beige",
+      "articulos": 3192
+    },
+    {
+      "color": "Light Blue",
+      "articulos": 2950
+    },
+    {
+      "color": "Red",
+      "articulos": 2940
+    },
+    {
+      "color": "Greenish Khaki",
+      "articulos": 2696
+    },
+    {
+      "color": "Beige",
+      "articulos": 2613
+    },
+    {
+      "color": "Off White",
+      "articulos": 2600
+    },
+    {
+      "color": "Dark Grey",
+      "articulos": 2598
+    },
+    {
+      "color": "Dark Red",
+      "articulos": 2258
+    },
+    {
+      "color": "Light Grey",
+      "articulos": 2058
+    }
+  ],
+  "apariencias_top": [
+    {
+      "apariencia": "Solid",
+      "articulos": 47640
+    },
+    {
+      "apariencia": "All over pattern",
+      "articulos": 16605
+    },
+    {
+      "apariencia": "Melange",
+      "articulos": 5737
+    },
+    {
+      "apariencia": "Stripe",
+      "articulos": 4866
+    },
+    {
+      "apariencia": "Denim",
+      "articulos": 4740
+    },
+    {
+      "apariencia": "Front print",
+      "articulos": 3102
+    },
+    {
+      "apariencia": "Placement print",
+      "articulos": 2903
+    },
+    {
+      "apariencia": "Check",
+      "articulos": 2090
+    },
+    {
+      "apariencia": "Colour blocking",
+      "articulos": 1706
+    },
+    {
+      "apariencia": "Lace",
+      "articulos": 1501
+    },
+    {
+      "apariencia": "Other structure",
+      "articulos": 1478
+    },
+    {
+      "apariencia": "Application/3D",
+      "articulos": 1323
+    }
+  ],
+  "auditoria_completitud": [
+    {
+      "columna": "perceived_colour_master_name",
+      "completos": 101039,
+      "no_informado_o_vacio": 630,
+      "pct_completo": 99.38,
+      "pct_no_informado": 0.62,
+      "valores_unicos": 20
+    },
+    {
+      "columna": "detail_desc",
+      "completos": 101272,
+      "no_informado_o_vacio": 397,
+      "pct_completo": 99.61,
+      "pct_no_informado": 0.39,
+      "valores_unicos": 41182
+    },
+    {
+      "columna": "product_type_name",
+      "completos": 101550,
+      "no_informado_o_vacio": 119,
+      "pct_completo": 99.88,
+      "pct_no_informado": 0.12,
+      "valores_unicos": 123
+    },
+    {
+      "columna": "product_group_name",
+      "completos": 101550,
+      "no_informado_o_vacio": 119,
+      "pct_completo": 99.88,
+      "pct_no_informado": 0.12,
+      "valores_unicos": 16
+    },
+    {
+      "columna": "graphical_appearance_name",
+      "completos": 101642,
+      "no_informado_o_vacio": 27,
+      "pct_completo": 99.97,
+      "pct_no_informado": 0.03,
+      "valores_unicos": 30
+    },
+    {
+      "columna": "colour_group_name",
+      "completos": 101662,
+      "no_informado_o_vacio": 7,
+      "pct_completo": 99.99,
+      "pct_no_informado": 0.01,
+      "valores_unicos": 50
+    },
+    {
+      "columna": "perceived_colour_value_name",
+      "completos": 101662,
+      "no_informado_o_vacio": 7,
+      "pct_completo": 99.99,
+      "pct_no_informado": 0.01,
+      "valores_unicos": 8
+    },
+    {
+      "columna": "index_code",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 10
+    },
+    {
+      "columna": "garment_group_name",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 20
+    },
+    {
+      "columna": "garment_group_no",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 20
+    },
+    {
+      "columna": "section_name",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 53
+    },
+    {
+      "columna": "section_no",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 53
+    },
+    {
+      "columna": "index_group_name",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 5
+    },
+    {
+      "columna": "index_group_no",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 5
+    },
+    {
+      "columna": "index_name",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 10
+    },
+    {
+      "columna": "article_id",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 101669
+    },
+    {
+      "columna": "department_name",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 227
+    },
+    {
+      "columna": "department_no",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 276
+    },
+    {
+      "columna": "product_code",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 44718
+    },
+    {
+      "columna": "perceived_colour_value_id",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 8
+    },
+    {
+      "columna": "colour_group_code",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 50
+    },
+    {
+      "columna": "graphical_appearance_no",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 30
+    },
+    {
+      "columna": "product_type_no",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 124
+    },
+    {
+      "columna": "prod_name",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 43375
+    },
+    {
+      "columna": "perceived_colour_master_id",
+      "completos": 101669,
+      "no_informado_o_vacio": 0,
+      "pct_completo": 100.0,
+      "pct_no_informado": 0.0,
+      "valores_unicos": 20
+    }
+  ],
+  "vocabulario_top": [
+    {
+      "termino": "cotton",
+      "frecuencia": 5039
+    },
+    {
+      "termino": "waist",
+      "frecuencia": 4988
+    },
+    {
+      "termino": "top",
+      "frecuencia": 4859
+    },
+    {
+      "termino": "jersey",
+      "frecuencia": 4229
+    },
+    {
+      "termino": "sleeves",
+      "frecuencia": 3949
+    },
+    {
+      "termino": "long",
+      "frecuencia": 3803
+    },
+    {
+      "termino": "hem",
+      "frecuencia": 3604
+    },
+    {
+      "termino": "pockets",
+      "frecuencia": 3557
+    },
+    {
+      "termino": "cuffs",
+      "frecuencia": 3424
+    },
+    {
+      "termino": "elasticated",
+      "frecuencia": 2819
+    },
+    {
+      "termino": "short",
+      "frecuencia": 2780
+    },
+    {
+      "termino": "fabric",
+      "frecuencia": 2684
+    },
+    {
+      "termino": "dress",
+      "frecuencia": 2684
+    },
+    {
+      "termino": "lined",
+      "frecuencia": 2658
+    },
+    {
+      "termino": "zip",
+      "frecuencia": 2364
+    },
+    {
+      "termino": "neck",
+      "frecuencia": 2231
+    },
+    {
+      "termino": "down",
+      "frecuencia": 2032
+    },
+    {
+      "termino": "weave",
+      "frecuencia": 2021
+    },
+    {
+      "termino": "ribbing",
+      "frecuencia": 1978
+    },
+    {
+      "termino": "wide",
+      "frecuencia": 1865
+    }
+  ]
+}
