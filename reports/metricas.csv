@@ -1,0 +1,10 @@
+﻿modelo,conjunto,f1_macro,accuracy,balanced_accuracy,f1_weighted,precision_macro,recall_macro,tiempo_seg
+Regresión Logística,entrenamiento,0.9481,0.9439,0.9717,0.9438,0.9282,0.9717,19.32
+Regresión Logística,validacion,0.8174,0.854,0.8413,0.8539,0.8025,0.8413,19.32
+Regresión Logística,prueba,0.8283,0.864,0.8446,0.8646,0.8226,0.8446,19.32
+LinearSVC (calibrado),entrenamiento,0.9585,0.9596,0.9582,0.9595,0.9605,0.9582,1.54
+LinearSVC (calibrado),validacion,0.8309,0.867,0.8293,0.8652,0.8456,0.8293,1.54
+LinearSVC (calibrado),prueba,0.8302,0.8683,0.8219,0.867,0.856,0.8219,1.54
+Complement Naive Bayes,entrenamiento,0.8424,0.8933,0.8245,0.8904,0.8977,0.8245,0.05
+Complement Naive Bayes,validacion,0.7191,0.8075,0.71,0.7955,0.8146,0.71,0.05
+Complement Naive Bayes,prueba,0.7263,0.8081,0.7108,0.7978,0.8233,0.7108,0.05

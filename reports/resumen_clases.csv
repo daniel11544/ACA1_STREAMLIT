@@ -1,0 +1,61 @@
+﻿modelo,clase,precision,recall,f1_score,support
+Regresión Logística,Accessories,0.9735,0.9381,0.9555,1761
+Regresión Logística,Blouses,0.8167,0.7849,0.8005,874
+Regresión Logística,Dressed,0.7778,0.7887,0.7832,142
+Regresión Logística,Dresses Ladies,0.6708,0.8156,0.7361,732
+Regresión Logística,Dresses/Skirts girls,0.7124,0.7217,0.7171,230
+Regresión Logística,Jersey Basic,0.7814,0.8458,0.8123,1154
+Regresión Logística,Jersey Fancy,0.8897,0.8034,0.8443,3041
+Regresión Logística,Knitwear,0.9133,0.9328,0.9229,982
+Regresión Logística,Outdoor,0.8493,0.9081,0.8777,664
+Regresión Logística,Shirts,0.8922,0.8946,0.8934,370
+Regresión Logística,Shoes,0.9688,0.9866,0.9776,818
+Regresión Logística,Shorts,0.7238,0.8734,0.7916,237
+Regresión Logística,Skirts,0.5517,0.904,0.6852,177
+Regresión Logística,Socks and Tights,0.9459,0.9379,0.9418,354
+Regresión Logística,Special Offers,0.6364,0.359,0.459,156
+Regresión Logística,Swimwear,0.9037,0.9728,0.937,405
+Regresión Logística,Trousers,0.8746,0.805,0.8384,1031
+Regresión Logística,Trousers Denim,0.8382,0.9088,0.8721,570
+Regresión Logística,"Under-, Nightwear",0.9685,0.9312,0.9495,1090
+Regresión Logística,Woven/Jersey/Knitted mix Baby,0.7631,0.7794,0.7711,281
+LinearSVC (calibrado),Accessories,0.9688,0.9517,0.9602,1761
+LinearSVC (calibrado),Blouses,0.821,0.7975,0.8091,874
+LinearSVC (calibrado),Dressed,0.8527,0.7746,0.8118,142
+LinearSVC (calibrado),Dresses Ladies,0.7077,0.7937,0.7482,732
+LinearSVC (calibrado),Dresses/Skirts girls,0.7926,0.6478,0.7129,230
+LinearSVC (calibrado),Jersey Basic,0.8337,0.7296,0.7782,1154
+LinearSVC (calibrado),Jersey Fancy,0.8131,0.8869,0.8484,3041
+LinearSVC (calibrado),Knitwear,0.9348,0.9348,0.9348,982
+LinearSVC (calibrado),Outdoor,0.8608,0.9217,0.8902,664
+LinearSVC (calibrado),Shirts,0.9527,0.8703,0.9096,370
+LinearSVC (calibrado),Shoes,0.9767,0.9731,0.9749,818
+LinearSVC (calibrado),Shorts,0.7626,0.827,0.7935,237
+LinearSVC (calibrado),Skirts,0.617,0.8192,0.7039,177
+LinearSVC (calibrado),Socks and Tights,0.9618,0.9237,0.9424,354
+LinearSVC (calibrado),Special Offers,0.8077,0.2692,0.4038,156
+LinearSVC (calibrado),Swimwear,0.9406,0.9383,0.9394,405
+LinearSVC (calibrado),Trousers,0.8601,0.8409,0.8504,1031
+LinearSVC (calibrado),Trousers Denim,0.8756,0.8895,0.8825,570
+LinearSVC (calibrado),"Under-, Nightwear",0.9641,0.9367,0.9502,1090
+LinearSVC (calibrado),Woven/Jersey/Knitted mix Baby,0.8163,0.7117,0.7605,281
+Complement Naive Bayes,Accessories,0.9522,0.9506,0.9514,1761
+Complement Naive Bayes,Blouses,0.6472,0.762,0.6999,874
+Complement Naive Bayes,Dressed,0.7934,0.6761,0.73,142
+Complement Naive Bayes,Dresses Ladies,0.5674,0.7473,0.645,732
+Complement Naive Bayes,Dresses/Skirts girls,0.8033,0.213,0.3368,230
+Complement Naive Bayes,Jersey Basic,0.8798,0.4948,0.6334,1154
+Complement Naive Bayes,Jersey Fancy,0.7622,0.8339,0.7965,3041
+Complement Naive Bayes,Knitwear,0.866,0.9216,0.8929,982
+Complement Naive Bayes,Outdoor,0.8155,0.9322,0.87,664
+Complement Naive Bayes,Shirts,0.822,0.8486,0.8351,370
+Complement Naive Bayes,Shoes,0.9487,0.9939,0.9707,818
+Complement Naive Bayes,Shorts,0.8627,0.1857,0.3056,237
+Complement Naive Bayes,Skirts,0.631,0.5989,0.6145,177
+Complement Naive Bayes,Socks and Tights,0.9377,0.8927,0.9146,354
+Complement Naive Bayes,Special Offers,0.9333,0.1795,0.3011,156
+Complement Naive Bayes,Swimwear,0.9173,0.8765,0.8965,405
+Complement Naive Bayes,Trousers,0.6878,0.872,0.769,1031
+Complement Naive Bayes,Trousers Denim,0.8654,0.8684,0.8669,570
+Complement Naive Bayes,"Under-, Nightwear",0.9103,0.9404,0.9251,1090
+Complement Naive Bayes,Woven/Jersey/Knitted mix Baby,0.8633,0.427,0.5714,281
